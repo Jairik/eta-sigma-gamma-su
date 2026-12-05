@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eta Sigma Gamma at SU</title>
+<meta name="description" content="Epsilon Xi chapter of Eta Sigma Gamma, the national health education honorary, at Salisbury University. Research, teaching and service.">
+<meta name="theme-color" content="#04110C">
+<meta property="og:title" content="Eta Sigma Gamma, Epsilon Xi at Salisbury University">
+<meta property="og:description" content="The national health education honorary on the Eastern Shore. Research, teaching and service since 1967.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Cg fill='none' stroke-width='16' stroke-linecap='round'%3E%3Cpath d='M0,-32 A32,32 0 0 1 27.7,16' stroke='%233DBE6B'/%3E%3Cpath d='M27.7,16 A32,32 0 0 1 -27.7,16' stroke='%23F4B419'/%3E%3Cpath d='M-27.7,16 A32,32 0 0 1 0,-32' stroke='%232B6CD9'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..800;1,300..800&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body class="loading">
+
+<!-- ======= Loader: lighting the lamp ======= -->
+<div id="loader" aria-hidden="true">
+  <div class="ld-lamp">
+    <svg viewBox="0 0 120 160" class="ld-svg">
+      <defs>
+        <radialGradient id="fl" cx="50%" cy="70%" r="60%">
+          <stop offset="0" stop-color="#FFF6D6"/><stop offset=".45" stop-color="#FFD56B"/><stop offset="1" stop-color="#F4B419"/>
+        </radialGradient>
+      </defs>
+      <path class="ld-flame" d="M60 18 C72 42 80 56 78 72 C76 86 68 94 60 94 C52 94 44 86 42 72 C40 56 48 42 60 18Z" fill="url(#fl)"/>
+      <path d="M60 64 C64 74 66 80 64 86 C62 90 58 90 56 86 C54 80 56 74 60 64Z" fill="#2B6CD9" opacity=".85"/>
+      <path d="M18 112 Q60 150 102 112 Z" fill="none" stroke="#3DBE6B" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M102 112 Q112 104 116 96" fill="none" stroke="#3DBE6B" stroke-width="4" stroke-linecap="round"/>
+      <path d="M44 138 h32" stroke="#3DBE6B" stroke-width="4" stroke-linecap="round"/>
+      <path d="M60 94 v18" stroke="#F4B419" stroke-width="3"/>
+    </svg>
+    <div class="ld-burst"></div>
+  </div>
+  <p class="ld-text">Lighting the lamp <span class="ld-num">0</span>%</p>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Eta Sigma Gamma, back to top">
+    <svg class="mark" viewBox="-50 -50 100 100" aria-hidden="true"><g fill="none" stroke-width="15" stroke-linecap="round"><path d="M0,-32 A32,32 0 0 1 27.7,16" stroke="#3DBE6B"/><path d="M27.7,16 A32,32 0 0 1 -27.7,16" stroke="#F4B419"/><path d="M-27.7,16 A32,32 0 0 1 0,-32" stroke="#2B6CD9"/></g></svg>
+    <span class="brand-txt"><b>ESG</b> Epsilon Xi</span>
+  </a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#pillars">Pillars</a>
+    <a href="#highlights">Highlights</a>
+    <a href="#crest">Crest</a>
+    <a href="#history">History</a>
+  </nav>
+  <a class="btn btn-gold btn-sm magnetic" href="#join">Join us</a>
+</header>
+
+<main id="main">
+
+  <!-- ======= HERO ======= -->
+  <section class="hero" id="top" data-shape="trillium">
+    <p class="hero-kicker">Epsilon Xi chapter at Salisbury University</p>
+    <h1 class="hero-title" aria-label="Eta Sigma Gamma">
+      <span class="line" data-split>Eta</span>
+      <span class="line" data-split>Sigma</span>
+      <span class="line outline" data-split>Gamma</span>
+    </h1>
+    <p class="hero-sub">The national health education honorary, on the Eastern Shore. Research, teaching and service since 1967.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold magnetic" href="https://docs.google.com/forms/d/e/1FAIpQLSdLwACEchdqY267dIcOCw6Ez5Zz_qVUiq9UIyBiFkZU-sjcLA/viewform" target="_blank" rel="noopener">Fill out the interest form</a>
+      <a class="btn btn-ghost magnetic" href="https://www.instagram.com/eta_sigma_gamma_su/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>
+        @eta_sigma_gamma_su
+      </a>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span></span>Scroll to bloom</div>
+  </section>
+
+  <!-- ======= MARQUEE ======= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="mq-row solid"><div class="mq-inner"><span>Research</span><i>✺</i><span>Teaching</span><i>✺</i><span>Service</span><i>✺</i><span>Advocacy</span><i>✺</i></div></div>
+    <div class="mq-row hollow"><div class="mq-inner"><span>Public health</span><i>✦</i><span>Eastern Shore</span><i>✦</i><span>ΗΣΓ</span><i>✦</i><span>Epsilon Xi</span><i>✦</i></div></div>
+  </div>
+
+  <!-- ======= ABOUT ======= -->
+  <section class="section about" id="about" data-shape="letters">
+    <p class="statement" data-words>We're the public health people who study it, teach it and show up for it. Epsilon Xi is Salisbury University's chapter of Eta Sigma Gamma, the only national honorary for health education.</p>
+    <dl class="facts">
+      <div class="fact"><dt>Founded</dt><dd>August 14, 1967, at Ball State University in Muncie, Indiana</dd></div>
+      <div class="fact"><dt>Colors</dt><dd>Dark green and gold</dd></div>
+      <div class="fact"><dt>Flower</dt><dd>The trillium: three green leaves around a gold center</dd></div>
+      <div class="fact"><dt>Home at SU</dt><dd>The Public Health Program, College of Health &amp; Human Services</dd></div>
+    </dl>
+  </section>
+
+  <!-- ======= PILLARS (pinned horizontal) ======= -->
+  <section class="pillars" id="pillars" aria-label="Our pillars">
+    <div class="pillars-track">
+      <article class="pillar" data-shape="helix">
+        <div class="pillar-copy">
+          <p class="pillar-count">Pillar one of three</p>
+          <h2 class="pillar-word">Research</h2>
+          <h3 class="pillar-sub">Asking better questions about health.</h3>
+          <p>Members dig into the evidence behind how people live, eat, sleep and cope, from campus surveys to <em>The Health Educator</em>, ESG's own peer-reviewed journal.</p>
+        </div>
+      </article>
+      <article class="pillar" data-shape="flame">
+        <div class="pillar-copy">
+          <p class="pillar-count">Pillar two of three</p>
+          <h2 class="pillar-word">Teaching</h2>
+          <h3 class="pillar-sub">Turning evidence into everyday habits.</h3>
+          <p>Health education is the craft of making science usable. That's our wellbeing posts, tabling on campus and the Self Care series on Instagram.</p>
+        </div>
+      </article>
+      <article class="pillar" data-shape="heart">
+        <div class="pillar-copy">
+          <p class="pillar-count">Pillar three of three</p>
+          <h2 class="pillar-word">Service</h2>
+          <h3 class="pillar-sub">Showing up for the Shore.</h3>
+          <p>Service and advocacy round out the honorary's pillars: campus events, community partners and the occasional pug-assisted stress break.</p>
+        </div>
+      </article>
+    </div>
+    <div class="pillar-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+  </section>
+
+  <!-- ======= NUMBERS ======= -->
+  <section class="section numbers" id="numbers" data-shape="galaxy">
+    <h2 class="h2">The honorary, by the numbers</h2>
+    <div class="stats">
+      <div class="stat"><span class="stat-num" data-count="1967">1967</span><span class="stat-label">Year Eta Sigma Gamma was founded</span></div>
+      <div class="stat"><span class="stat-num" data-count="85" data-suffix="+">85+</span><span class="stat-label">Collegiate chapters across the country</span></div>
+      <div class="stat"><span class="stat-num" data-count="215">215</span><span class="stat-label">Posts on the Epsilon Xi feed</span></div>
+      <div class="stat"><span class="stat-num" data-count="376">376</span><span class="stat-label">People following along on Instagram</span></div>
+    </div>
+    <p class="note">Instagram counts as of November 2026.</p>
+  </section>
+
+  <!-- ======= HIGHLIGHTS ======= -->
+  <section class="section highlights" id="highlights" data-shape="ring">
+    <h2 class="h2">Tap a highlight</h2>
+    <p class="lede">The same four highlights from our Instagram, blown up to full size.</p>
+    <div class="rings">
+      <button class="ring-btn" data-story="events">
+        <span class="ring"><span class="cover cover-events"><em>Health<br>Events</em> 🌍</span></span>
+        <span class="ring-label">Events!</span>
+      </button>
+      <button class="ring-btn" data-story="wellbeing">
+        <span class="ring"><span class="cover cover-well"><em>Health &amp;<br>Safety</em></span></span>
+        <span class="ring-label">Wellbeing 🌼</span>
+      </button>
+      <button class="ring-btn" data-story="selfcare">
+        <span class="ring"><span class="cover cover-self"><em>Be kind to<br>your mind</em> 🤍</span></span>
+        <span class="ring-label">Self Care!</span>
+      </button>
+      <button class="ring-btn" data-story="inductees">
+        <span class="ring"><span class="cover cover-ind"><svg viewBox="-50 -50 100 100" aria-hidden="true"><g fill="none" stroke-width="15" stroke-linecap="round"><path d="M0,-32 A32,32 0 0 1 27.7,16" stroke="#3DBE6B"/><path d="M27.7,16 A32,32 0 0 1 -27.7,16" stroke="#F4B419"/><path d="M-27.7,16 A32,32 0 0 1 0,-32" stroke="#2B6CD9"/></g></svg></span></span>
+        <span class="ring-label">Inductees</span>
+      </button>
+    </div>
+    <a class="text-link" href="https://www.instagram.com/eta_sigma_gamma_su/" target="_blank" rel="noopener">See all 215 posts on Instagram</a>
+  </section>
+
+  <!-- ======= BREATHE ======= -->
+  <section class="section breathe" id="breathe" data-shape="sphere">
+    <div class="breathe-stage">
+      <div class="breathe-ring" aria-hidden="true"></div>
+      <p class="breathe-phase" aria-live="polite">Ready when you are</p>
+      <p class="breathe-count" aria-hidden="true"></p>
+    </div>
+    <div class="breathe-copy">
+      <h2 class="h2">Take sixteen seconds</h2>
+      <p>Box breathing: in for four, hold for four, out for four, hold for four. The particles breathe with you.</p>
+      <button class="btn btn-gold magnetic" id="breathe-btn" type="button" aria-pressed="false">Start breathing</button>
+    </div>
+  </section>
+
+  <!-- ======= CREST ======= -->
+  <section class="section crest" id="crest" data-shape="insignia">
+    <div class="crest-copy">
+      <h2 class="h2">Read the crest</h2>
+      <p class="lede">The insignia is a triangle wrapped in three joined circles marked teaching, research and service. Inside are four smaller triangles, each with its own symbol.</p>
+      <ul class="symbols">
+        <li>
+          <svg viewBox="-20 -20 40 40" aria-hidden="true"><path d="M-15,-7 Q-7,-12 0,-7 L0,11 Q-7,6 -15,11 Z M15,-7 Q7,-12 0,-7 L0,11 Q7,6 15,11 Z"/></svg>
+          <div><h3>The open book</h3><p>Education. Learn it right before you teach it.</p></div>
+        </li>
+        <li>
+          <svg viewBox="-20 -20 40 40" aria-hidden="true"><path d="M-4,-16 L3,-16 L3,2 L-4,2 Z M-0.5,2 L-0.5,8 M-13,14 L13,14 M5,-6 Q14,-2 10,10 M-6,10 L8,10"/></svg>
+          <div><h3>The microscope</h3><p>Research. Evidence comes before advice.</p></div>
+        </li>
+        <li>
+          <svg viewBox="-20 -20 40 40" aria-hidden="true"><path d="M-9,12 L-9,-4 M-4,12 L-4,-12 M1,12 L1,-13 M6,12 L6,-9 M-9,12 Q-1,20 9,12 L9,0 M-9,2 L-15,-4"/></svg>
+          <div><h3>The outstretched hand</h3><p>Service and advocacy. Health is something you do for other people, too.</p></div>
+        </li>
+        <li>
+          <svg viewBox="-20 -20 40 40" aria-hidden="true"><path d="M-15,4 Q0,16 15,4 Z M15,4 Q19,0 19,-4 M-7,15 L7,15 M0,4 L0,-2 M0,-2 Q-4,-8 0,-16 Q4,-8 0,-2"/></svg>
+          <div><h3>The lamp of learning</h3><p>Teaching ideals. A lamp is lit at every initiation ceremony.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ======= HISTORY ======= -->
+  <section class="section history" id="history" data-shape="wave">
+    <h2 class="h2">How the lamp got lit</h2>
+    <ol class="timeline">
+      <li class="tl-item"><span class="tl-year">1967</span><div class="tl-body"><h3>An honorary is born</h3><p>Warren Schaller, Robert Synovitz and William Bock of Ball State's physiology and health science department incorporate Eta Sigma Gamma on August 14.</p></div></li>
+      <li class="tl-item"><span class="tl-year">1968</span><div class="tl-body"><h3>Alpha chapter</h3><p>On May 12, 21 students, 4 alumni and 5 faculty become the first members ever initiated.</p></div></li>
+      <li class="tl-item"><span class="tl-year">1999</span><div class="tl-body"><h3>A seat at the table</h3><p>ESG joins the Coalition of National Health Education Organizations.</p></div></li>
+      <li class="tl-item"><span class="tl-year">2017</span><div class="tl-body"><h3>The first Fellows</h3><p>The honorary names its inaugural class of Fellows, who can now sign their names with FESG.</p></div></li>
+      <li class="tl-item"><span class="tl-year">2026</span><div class="tl-body"><h3>Salisbury on the national list</h3><p>SU's Alexis Davis is named an ESG &amp; NCHEC Undergraduate Major of the Year.</p></div></li>
+      <li class="tl-item"><span class="tl-year">Now</span><div class="tl-body"><h3>Epsilon Xi, still glowing</h3><p>Inductions, wellbeing drops and campus events, with 215 posts and counting.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- ======= JOIN ======= -->
+  <section class="section join" id="join" data-shape="bloom">
+    <h2 class="join-title">Your lamp is waiting.</h2>
+    <p class="lede">Membership is open to Public Health majors and Health minors who meet the chapter's requirements.</p>
+    <ol class="steps">
+      <li><b>Check that you're eligible.</b> Ask the chapter or advisor Dr. Brandye Nobiling, Ph.D., CHES.</li>
+      <li><b>Fill out the interest form.</b> It's the same link that's in our Instagram bio.</li>
+      <li><b>Get initiated.</b> New members join at the chapter's annual initiation ceremony.</li>
+    </ol>
+    <a class="btn btn-gold btn-xl magnetic" id="join-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdLwACEchdqY267dIcOCw6Ez5Zz_qVUiq9UIyBiFkZU-sjcLA/viewform" target="_blank" rel="noopener">Fill out the interest form</a>
+    <p class="key">Each year the chapter's Public Health Scholarship Key Award goes to the graduating member with the highest cumulative GPA.</p>
+  </section>
+
+</main>
+
+<footer class="footer" data-shape="dust">
+  <p class="foot-mark" aria-hidden="true">ΗΣΓ</p>
+  <div class="foot-grid">
+    <div>
+      <p class="foot-name">Eta Sigma Gamma, Epsilon Xi chapter</p>
+      <p>Salisbury University, Salisbury, Maryland</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="https://www.instagram.com/eta_sigma_gamma_su/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdLwACEchdqY267dIcOCw6Ez5Zz_qVUiq9UIyBiFkZU-sjcLA/viewform" target="_blank" rel="noopener">Interest form</a></li>
+      <li><a href="https://etasigmagamma.org/" target="_blank" rel="noopener">ESG national</a></li>
+      <li><a href="https://www.salisbury.edu/administration/academic-affairs/acad-honor-societies.aspx" target="_blank" rel="noopener">SU honor societies</a></li>
+    </ul>
+  </div>
+  <p class="disclaimer">Unofficial fan-made site. Not produced or endorsed by Salisbury University or Eta Sigma Gamma national. Wellness tips are general information, not medical advice.</p>
+</footer>
+
+<!-- ======= Story viewer ======= -->
+<dialog id="story" aria-label="Highlight story">
+  <div class="st-card">
+    <div class="st-bars"></div>
+    <div class="st-head">
+      <svg class="st-avatar" viewBox="-50 -50 100 100" aria-hidden="true"><g fill="none" stroke-width="15" stroke-linecap="round"><path d="M0,-32 A32,32 0 0 1 27.7,16" stroke="#3DBE6B"/><path d="M27.7,16 A32,32 0 0 1 -27.7,16" stroke="#F4B419"/><path d="M-27.7,16 A32,32 0 0 1 0,-32" stroke="#2B6CD9"/></g></svg>
+      <span class="st-name">eta_sigma_gamma_su</span>
+      <span class="st-title"></span>
+      <button class="st-close" type="button" aria-label="Close story">✕</button>
+    </div>
+    <div class="st-slide" aria-live="polite"></div>
+    <button class="st-tap st-prev" type="button" aria-label="Previous slide"></button>
+    <button class="st-tap st-next" type="button" aria-label="Next slide"></button>
+  </div>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script type="module" src="main.js"></script>
+<script>setTimeout(function(){var l=document.getElementById('loader');if(l){l.remove();document.body.classList.remove('loading')}},7000)</script>
+</body>
+</html>
